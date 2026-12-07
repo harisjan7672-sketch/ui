@@ -5,6 +5,6 @@
   "versionName": "2.8",
   "apkUrl": "https://github.com/harisjan7672-sketch/ui/releases/latest/download/app-release.apk",
   "changelog": "• ESP fix\n• Silent aim improved",
-  "force": true,
+  "force": false,
   "sha256": "39B6E6E5CA745530B1FC73FA48B758738E099EBE8A16477AF4C0A136F1BE563F"
 }
