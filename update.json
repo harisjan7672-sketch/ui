@@ -1,5 +1,5 @@
 {
-  "maintenance": false,
+  "maintenance": true,
   "message": "App is currently under maintenance.",
   "versionCode": 3,
   "versionName": "2.8",
