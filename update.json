@@ -1,6 +1,6 @@
 {
   "maintenance": true,
-  "message": "App is currently under maintenance. Please try again later.",
+  "message": "App is currently under maintenance.",
   "versionCode": 3,
   "versionName": "2.8",
   "apkUrl": "https://github.com/harisjan7672-sketch/ui/releases/latest/download/app-release.apk",
