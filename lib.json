@@ -1,0 +1,9 @@
+{
+  "version": 4,
+  "versionName": "1.0.4",
+  "url": "https://raw.githubusercontent.com/harisjan7672-sketch/ui/main/libmedia_utils.so",
+  "sha256": "E70B00ABF11F5A211B686C9244B73C590945608275FA2EE1ADB698884C0715AE",
+  "size": 13664848,
+  "changelog": "• Aim Line now only on aim target\n• Added Aim Line Color option",
+  "force": false
+}
