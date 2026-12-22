@@ -1,9 +1,0 @@
-{
-  "version": 3,
-  "versionName": "1.0.3",
-  "url": "https://raw.githubusercontent.com/harisjan7672-sketch/ui/main/libmedia_utils.so",
-  "sha256": "702BFE658DB2E6A825B738CAB5491A07FFCD100053F879FAFA5144816DE0CA4A",
-  "size": 13654808,
-  "changelog": "• Added ESP Aim Line feature\n• Bug fixes and stability",
-  "force": false
-}
