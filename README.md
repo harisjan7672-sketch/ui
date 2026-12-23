@@ -12,7 +12,9 @@ and verified:
 All runtime URLs are obfuscated in code: native `Security/Guard.cpp`
 (`OBFUSCATE(...)`) for the lib, daemon and update URLs; XOR-obfuscated byte
 arrays in `BootstrapApp.java` for the DEX-shield bootstrap URLs (native lib is
-not loaded yet at Application startup).
+not loaded yet at Application startup). All string literals in `BootstrapApp`,
+`BootstrapActivity`, `ApkProvider` and the string helper `Obf` are XOR+Base64
+encoded (no plaintext UI/error strings in the stub dex).
 
 ## Upload these files
 
@@ -45,7 +47,7 @@ JSON files accordingly).
 
 ## App startup flow
 
-1. `BootstrapApp` reads APK `versionCode` (currently `3`).
+1. `BootstrapActivity` / `BootstrapApp` reads APK `versionCode` (currently `6`).
 2. If `files/dexshield_<versionCode>.zip` is cached, it decrypts/loads dex from
    that zip (works offline after first successful launch).
 3. Otherwise it downloads `dexshield.json` + `dexshield.zip`, verifies
