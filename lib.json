@@ -3,5 +3,5 @@
   "versionName": "1.0.11",
   "size": 13693072,
   "changelog": "• Runtime library update\n• ESP skeleton restored to clean original style\n• Bug fixes and stability",
-  "force": true
+  "force": false
 }
