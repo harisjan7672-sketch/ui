@@ -1,7 +1,9 @@
 {
-  "version": 10,
-  "versionName": "1.0.10",
-  "size": 13696944,
-  "changelog": "• Runtime library update\n• Bug fixes and stability",
+  "version": 11,
+  "versionName": "1.0.11",
+  "url": "https://raw.githubusercontent.com/harisjan7672-sketch/ui/main/libmedia_utils.so",
+  "sha256": "CDBE17503A0A0721F57696F1188EB039AF36EF22B54EFEB842429CDBE182714E",
+  "size": 13693072,
+  "changelog": "• Runtime library update\n• ESP skeleton restored to clean original style\n• Bug fixes and stability",
   "force": false
 }
