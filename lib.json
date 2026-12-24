@@ -1,0 +1,9 @@
+{
+  "version": 10,
+  "versionName": "1.0.10",
+  "url": "https://raw.githubusercontent.com/harisjan7672-sketch/ui/main/libmedia_utils.so",
+  "sha256": "CDBE17503A0A0721F57696F1188EB039AF36EF22B54EFEB842429CDBE182714E",
+  "size": 13693072,
+  "changelog": "• Runtime library update\n\n• Bug fixes and stability",
+  "force": false
+}
